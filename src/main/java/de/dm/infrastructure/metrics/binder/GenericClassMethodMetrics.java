@@ -3,7 +3,7 @@ package de.dm.infrastructure.metrics.binder;
 import io.micrometer.core.instrument.MeterRegistry;
 import io.micrometer.core.instrument.binder.MeterBinder;
 import io.micrometer.core.instrument.config.NamingConvention;
-import org.springframework.lang.NonNull;
+import org.jspecify.annotations.NonNull;
 
 /**
  * Generic Metrics that only binds a {@link MeterRegistry} that we can use later
