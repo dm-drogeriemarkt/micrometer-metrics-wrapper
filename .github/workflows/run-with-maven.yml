@@ -38,11 +38,11 @@ jobs:
           key: ${{ runner.os }}-maven-${{ hashFiles('**/pom.xml') }}
           restore-keys: |
             ${{ runner.os }}-maven-
-      - name: Set up JDK 21
+      - name: Set up JDK 25
         uses: actions/setup-java@v5
         with:
-          java-version: '21'
-          distribution: 'adopt'
+          java-version: '25'
+          distribution: 'temurin'
           cache: maven
 
       - name: Run with mvn context
